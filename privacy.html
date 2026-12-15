@@ -34,7 +34,7 @@
 <div class="wrap">
   <header>
     <h1><span class="brand">Duebell Facility</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="meta">最終更新日 / Last updated: 2026-10-14 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+    <div class="meta">最終更新日 / Last updated: 2026-12-15 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
   </header>
 
   <!-- ================= 日本語 ================= -->
@@ -56,7 +56,7 @@
         <li>自動・手動のバックアップ（データベースと同じ場所の <code>backup</code> フォルダ。添付ファイルは同じ世代の zip）</li>
       </ul>
     </li>
-    <li>次回起動時に同じ状態で開く目的で、表示言語・同意した免責事項の版・列の幅・バックアップの控えの保存先が、本アプリの設定ファイル（<code>duebell_assets.ini</code>。Microsoft Store 版ではアプリ専用の領域）に保存されます。</li>
+    <li>次回起動時に同じ状態で開く目的で、表示言語・同意した免責事項の版・列の幅・バックアップの控えの保存先・サインイン時のお知らせのオン／オフと最後に表示した日が、本アプリの設定ファイル（<code>duebell_assets.ini</code>。Microsoft Store 版ではアプリ専用の領域）に保存されます。</li>
     <li><b>Duebell IT・Duebell Asset との共有</b>：利用者が同じデータベースファイルを選んだ場合、本アプリと Duebell IT・Asset が同じファイルを読み書きします。いずれも利用者のデバイス（または指定したフォルダ）の中だけで行われます。</li>
     <li>共有フォルダで使う場合、同時編集を防ぐためのロックファイルに、編集中の PC 名・Windows のユーザー名・時刻が書かれます。これは同じフォルダを使う利用者に「誰が編集中か」を示すためだけに使われます。</li>
     <li>業者の担当者名・電話番号など、利用者が入力した取引先の情報も、上記のデータベースにのみ保存されます。</li>
@@ -69,6 +69,8 @@
   <h3>3. ネットワーク・オンラインサービス</h3>
   <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。役所への申請や業者とのデータ連携も行いません。</p>
   <p>Microsoft Store 版では、試用期間とライセンスの確認、および購入を Windows と Microsoft Store の仕組みを通じて行います。これに伴う情報の取り扱いは <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>に従います。</p>
+  <p><b>サインイン時のお知らせ</b>：Windows へのサインイン時に、本アプリに含まれるお知らせのプログラム（<code>DuebellFacilityNotify.exe</code>）が上記のデータベースを読み取り専用で開き、超過・警戒の期限があれば画面に一覧を表示します。読み取りと表示は利用者のデバイスの中だけで行われ、どこにも送信しません。Microsoft Store 版ではアプリのスタートアップ タスクとして登録され、本アプリの設定または Windows の［設定］＞［アプリ］＞［スタートアップ］でオフにできます（Store 以外の版では、利用者がオンにしたときだけ Windows のユーザーのスタートアップ（レジストリの Run）に登録します）。</p>
+  <p>［ヘルプ］＞［Duebell シリーズのアプリ］から姉妹アプリを選んだときは、そのアプリの Microsoft Store のページを Microsoft Store アプリ（開けないときは既定のブラウザー）で開きます。ページのアドレスには、本アプリから開いたことを示す目印（<code>cid=facilityapp</code>）が付き、開発者は Microsoft の集計でその回数だけを知ることができます（個人を特定する情報は含まれません）。［ヘルプ］＞［G-Works のサイト（シリーズのアプリの一覧）］を選んだときは、開発者の製品サイト（<code>https://gworks-site.g-works-902.workers.dev/</code>）を既定のブラウザーで開きます。どちらも利用者が選んだときだけ開き、本アプリからそのページへ情報を送ることはありません。</p>
 
   <h3>4. 第三者への提供</h3>
   <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
@@ -113,7 +115,7 @@
         <li>Automatic and manual backups (a <code>backup</code> folder next to the database; attachments in a zip of the same generation)</li>
       </ul>
     </li>
-    <li>To open the App the way you left it, the display language, the version of the accepted disclaimer, column widths and the second backup folder are stored in the App's settings file (<code>duebell_assets.ini</code>; in the Microsoft Store version, in the App's own storage).</li>
+    <li>To open the App the way you left it, the display language, the version of the accepted disclaimer, column widths, the second backup folder, and whether the sign-in reminder is on and when it was last shown are stored in the App's settings file (<code>duebell_assets.ini</code>; in the Microsoft Store version, in the App's own storage).</li>
     <li><b>Sharing with Duebell IT and Duebell Asset</b>: when you choose the same database file, the App and Duebell IT / Asset read and write that file. This happens only on your device (or in the folder you chose).</li>
     <li>When the database is in a shared folder, a lock file records the editing PC's name, the Windows user name and the time, to prevent simultaneous editing. It is used only to show other users of the same folder who is editing.</li>
     <li>Vendor contact details you enter are stored only in the database above.</li>
@@ -126,6 +128,8 @@
   <h3>3. Network and online services</h3>
   <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts. It does not file anything with the authorities and exchanges no data with vendors.</p>
   <p>In the Microsoft Store version, the trial period, the licence check and purchases are handled by Windows and the Microsoft Store; the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> applies.</p>
+  <p><b>Reminder at sign-in</b>: when you sign in to Windows, the reminder program included with the App (<code>DuebellFacilityNotify.exe</code>) opens the database above read-only and, if anything is overdue or within the alert days, shows a list on the screen. Reading and showing happen only on your device; nothing is sent anywhere. In the Microsoft Store version it is registered as a startup task of the App, and you can turn it off in the App's settings or in Windows Settings &gt; Apps &gt; Startup (outside the Store version it is added to your Windows user's startup entries (the Run key of the registry) only when you turn it on).</p>
+  <p>When you choose one of our other apps under [Help] &gt; [Duebell series apps], the App opens its Microsoft Store page in the Microsoft Store app (or in your default browser if the Store app cannot be opened). The page address carries a tag showing that it was opened from the App (<code>cid=facilityapp</code>), so the developer can see in Microsoft's statistics how many times this happened, and nothing that identifies you. When you choose [Help] &gt; [G-Works website], the App opens the developer's product website (<code>https://gworks-site.g-works-902.workers.dev/</code>) in your default browser. Both open only when you choose them, and the App sends no information to these pages.</p>
 
   <h3>4. Sharing with third parties</h3>
   <p>Because the App does not collect data, it does not sell, share or disclose any data to third parties.</p>
